@@ -54,4 +54,3 @@ Praveen Negi
 
 Game Programmer
 Unity / C# / Unreal Engine / C++
-<img width="1115" height="477" alt="game 2" src="https://github.com/user-attachments/assets/5fb78dd7-359e-40a7-8e2f-581553c81ee7" />
