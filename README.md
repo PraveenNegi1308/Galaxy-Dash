@@ -1,5 +1,7 @@
 # Galaxy-Dash
 3D space obstacle game featuring 3 levels, developed using Unity and C#.
+## ゲーム画面 | Screenshots
+
 # GALAXY DASH ★ 3 LEVELS ★
 <img width="1112" height="460" alt="Start_Menu" src="https://github.com/user-attachments/assets/423c770b-4bb0-44cf-a9d1-e47a584bc3ec" />
 <img width="1002" height="432" alt="level2" src="https://github.com/user-attachments/assets/af4cee22-688d-4aa7-a2c3-a83d4014543b" />
@@ -41,8 +43,6 @@ while avoiding obstacles.
 
 また、当たり判定やシーン遷移などのゲームシステムを
 C#で実装しました。
-
-## ゲーム画面 | Screenshots
 
 ## ポートフォリオ | Portfolio
 
